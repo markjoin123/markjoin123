@@ -41,7 +41,6 @@ Backend engineer focused on **Java** and distributed systems — API gateways, l
 
 | Project | Pull request |
 | --- | --- |
-| [apache/shenyu](https://github.com/apache/shenyu) | [#8902](https://github.com/apache/shenyu/pull/8902) fix(rewrite): use RE2J so nested-quantifier rules cannot stall requests |
 | [apache/hertzbeat](https://github.com/apache/hertzbeat) | [#4478](https://github.com/apache/hertzbeat/pull/4478) [bugfix] resolve firing alerts when a monitor is deleted |
 | [pmd/pmd](https://github.com/pmd/pmd) | [#7426](https://github.com/pmd/pmd/pull/7426) [java] Fix #7425: UnusedAssignment false negative when all switch branches reassign |
 | [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) | [#15391](https://github.com/Kilo-Org/kilocode/pull/15391) fix(session): reset usage stats when forking a session<br>[#15489](https://github.com/Kilo-Org/kilocode/pull/15489) fix(agent-manager): preserve untracked symlinks when moving to worktree<br>[#15973](https://github.com/Kilo-Org/kilocode/pull/15973) fix(skill): resolve duplicate skill names deterministically |
