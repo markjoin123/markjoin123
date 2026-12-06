@@ -18,7 +18,7 @@ Backend engineer focused on **Java** and distributed systems — API gateways, l
 ### 📊 GitHub stats
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=markjoin123&show_icons=true&include_all_commits=true&hide_border=true" alt="GitHub stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=markjoin123&show_icons=true&include_all_commits=true&hide_border=true" alt="GitHub stats" />
 </p>
 
 <img src="https://streak-stats.demolab.com?user=markjoin123&hide_border=true" alt="GitHub streak" />
