@@ -62,7 +62,7 @@ Backend engineer focused on **Java** and distributed systems — API gateways, l
 | --- | --- |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | [#1347](https://github.com/DietrichGebert/ponytail/pull/1347) fix(band): count only the turns since /clear in the task cost<br>[#1349](https://github.com/DietrichGebert/ponytail/pull/1349) fix(band): write board.html when importing past sessions<br>[#1597](https://github.com/DietrichGebert/ponytail/pull/1597) fix(band): count a forked session's copied replies once |
 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | [#48249](https://github.com/pingdotgg/t3code/pull/48249) fix(web): keep usage-limit banner actions and one info icon in a narrow pane |
-| [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) | [#8516](https://github.com/l0ng-ai/openidea/pull/8516) fix(language): classify PHP public as Public in Structure outline |
+| [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) | [#8516](https://github.com/l0ng-ai/openidea/pull/8516) fix(language): classify PHP public as Public in Structure outline<br>[#8665](https://github.com/l0ng-ai/openidea/pull/8665) fix(keymap): add Rider's extra ReSharper shortcuts |
 
 </details>
 
