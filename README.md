@@ -42,7 +42,7 @@ Backend engineer focused on **Java** and distributed systems — API gateways, l
 | --- | --- |
 | [JetBrains/thinkrail](https://github.com/JetBrains/thinkrail) | [#1217](https://github.com/JetBrains/thinkrail/pull/1217) fix(server): read Ollama's reported context window<br>[#1413](https://github.com/JetBrains/thinkrail/pull/1413) fix(server): strip ANSI codes from extension session names<br>[#1590](https://github.com/JetBrains/thinkrail/pull/1590) fix(web): open path:line:column chat links at the cited line |
 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | [#48547](https://github.com/pingdotgg/t3code/pull/48547) fix(server): queue mid-turn skill mentions instead of steering them<br>[#48546](https://github.com/pingdotgg/t3code/pull/48546) fix(server): Antigravity no longer probes usage limits when access is denied |
-| [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) | [#8516](https://github.com/l0ng-ai/openidea/pull/8516) fix(language): classify PHP public as Public in Structure outline |
+| [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) | [#8516](https://github.com/l0ng-ai/openidea/pull/8516) fix(language): classify PHP public as Public in Structure outline<br>[#8665](https://github.com/l0ng-ai/openidea/pull/8665) fix(keymap): add Rider's extra ReSharper shortcuts |
 
 </details>
 
@@ -63,7 +63,6 @@ Backend engineer focused on **Java** and distributed systems — API gateways, l
 | --- | --- |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | [#1347](https://github.com/DietrichGebert/ponytail/pull/1347) fix(band): count only the turns since /clear in the task cost<br>[#1349](https://github.com/DietrichGebert/ponytail/pull/1349) fix(band): write board.html when importing past sessions<br>[#1597](https://github.com/DietrichGebert/ponytail/pull/1597) fix(band): count a forked session's copied replies once |
 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | [#48249](https://github.com/pingdotgg/t3code/pull/48249) fix(web): keep usage-limit banner actions and one info icon in a narrow pane |
-| [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) | [#8665](https://github.com/l0ng-ai/openidea/pull/8665) fix(keymap): add Rider's extra ReSharper shortcuts |
 
 </details>
 
