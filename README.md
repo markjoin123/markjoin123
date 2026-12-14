@@ -55,7 +55,7 @@ Backend engineer focused on **Java** and distributed systems — API gateways, l
 | [apache/hertzbeat](https://github.com/apache/hertzbeat) | [#4478](https://github.com/apache/hertzbeat/pull/4478) [bugfix] resolve firing alerts when a monitor is deleted |
 | [pmd/pmd](https://github.com/pmd/pmd) | [#7426](https://github.com/pmd/pmd/pull/7426) [java] Fix #7425: UnusedAssignment false negative when all switch branches reassign |
 | [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) | [#15391](https://github.com/Kilo-Org/kilocode/pull/15391) fix(session): reset usage stats when forking a session<br>[#15489](https://github.com/Kilo-Org/kilocode/pull/15489) fix(agent-manager): preserve untracked symlinks when moving to worktree<br>[#15973](https://github.com/Kilo-Org/kilocode/pull/15973) fix(skill): resolve duplicate skill names deterministically |
-| [lobehub/lobehub](https://github.com/lobehub/lobehub) | [#21666](https://github.com/lobehub/lobehub/pull/21666) fix(onboarding): return an empty template catalog on Market 401/403<br>[#24557](https://github.com/lobehub/lobehub/pull/24557) fix(conversation-flow): keep tooled final answers outside the fold |
+| [lobehub/lobehub](https://github.com/lobehub/lobehub) | [#21666](https://github.com/lobehub/lobehub/pull/21666) fix(onboarding): return an empty template catalog on Market 401/403<br>[#24557](https://github.com/lobehub/lobehub/pull/24557) fix(conversation-flow): keep tooled final answers outside the fold<br>[#25094](https://github.com/lobehub/lobehub/pull/25094) fix(model-runtime): keep Magpie user-named routing groups tool-capable |
 
 <details>
 <summary>显示更多</summary>
