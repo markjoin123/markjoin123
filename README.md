@@ -27,13 +27,36 @@ Backend engineer focused on **Java** and distributed systems — API gateways, l
 
 **Merged**
 
-| Project | Pull request |
-| --- | --- |
-| [apache/shenyu](https://github.com/apache/shenyu) | [#7861](https://github.com/apache/shenyu/pull/7861) fix(register): report the bound server port for gateway instance identity<br>[#8185](https://github.com/apache/shenyu/pull/8185) fix(admin): add PostgreSQL and Oracle reservation SQL for AppAuth requests<br>[#7987](https://github.com/apache/shenyu/pull/7987) fix(loadbalancer): track inflight for shortestResponse<br>[#8480](https://github.com/apache/shenyu/pull/8480) fix(admin): retry swagger pull at the backend root on 404<br>[#8512](https://github.com/apache/shenyu/pull/8512) test(admin): prefer prefixed swagger when both api-docs URLs return 200 |
-| [checkstyle/checkstyle](https://github.com/checkstyle/checkstyle) | [#22063](https://github.com/checkstyle/checkstyle/pull/22063) Migrate XpathRegressionNestedForDepthTest to verifyXpathWithInlineConfigParser |
-| [pmd/pmd](https://github.com/pmd/pmd) | [#7203](https://github.com/pmd/pmd/pull/7203) [java] Fix #4576: UseShortArrayInitializer false positive with arrays of parameterized types<br>[#7202](https://github.com/pmd/pmd/pull/7202) [java] Fix #4531: MissingStaticMethodInNonInstantiatableClass false positive with multiple top-level classes<br>[#7198](https://github.com/pmd/pmd/pull/7198) [java] Fix #6731: UnnecessaryFullyQualifiedName false positive for lombok Builder<br>[#7469](https://github.com/pmd/pmd/pull/7469) [cli] Fix #7468: Serialize non-interactive progress-bar updates |
-| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | [#2223](https://github.com/HKUDS/DeepTutor/pull/2223) fix(rag): index MinerU reference lists and skip page furniture<br>[#2332](https://github.com/HKUDS/DeepTutor/pull/2332) fix(ima): route search folder-name hits away from document hydration<br>[#2502](https://github.com/HKUDS/DeepTutor/pull/2502) fix: refuse mastery visual cards whose pixels were not inspected<br>[#2556](https://github.com/HKUDS/DeepTutor/pull/2556) fix: sync and index MDX documentation in knowledge bases |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | [#5267](https://github.com/thedotmack/claude-mem/pull/5267) fix(openrouter): resend once when an endpoint refuses to disable reasoning<br>[#5387](https://github.com/thedotmack/claude-mem/pull/5387) fix(context): time out hung context-reader requests<br>[#5401](https://github.com/thedotmack/claude-mem/pull/5401) fix(observer): fill missing proxy env from Claude user settings<br>[#5430](https://github.com/thedotmack/claude-mem/pull/5430) fix(sdk): preserve queued batches on Claude 429 replies |
+<table>
+  <thead>
+    <tr>
+      <th>Project</th>
+      <th>Pull request</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://github.com/apache/shenyu">apache/shenyu</a></td>
+      <td><a href="https://github.com/apache/shenyu/pull/7861">#7861</a> fix(register): report the bound server port for gateway instance identity<br><a href="https://github.com/apache/shenyu/pull/8185">#8185</a> fix(admin): add PostgreSQL and Oracle reservation SQL for AppAuth requests<br><a href="https://github.com/apache/shenyu/pull/7987">#7987</a> fix(loadbalancer): track inflight for shortestResponse<br><a href="https://github.com/apache/shenyu/pull/8480">#8480</a> fix(admin): retry swagger pull at the backend root on 404<br><a href="https://github.com/apache/shenyu/pull/8512">#8512</a> test(admin): prefer prefixed swagger when both api-docs URLs return 200<details><summary>显示更多</summary><a href="https://github.com/apache/shenyu/pull/9016">#9016</a> fix(admin): stop cyclic schema references from overflowing the swagger import</details></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/checkstyle/checkstyle">checkstyle/checkstyle</a></td>
+      <td><a href="https://github.com/checkstyle/checkstyle/pull/22063">#22063</a> Migrate XpathRegressionNestedForDepthTest to verifyXpathWithInlineConfigParser</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/pmd/pmd">pmd/pmd</a></td>
+      <td><a href="https://github.com/pmd/pmd/pull/7203">#7203</a> [java] Fix #4576: UseShortArrayInitializer false positive with arrays of parameterized types<br><a href="https://github.com/pmd/pmd/pull/7202">#7202</a> [java] Fix #4531: MissingStaticMethodInNonInstantiatableClass false positive with multiple top-level classes<br><a href="https://github.com/pmd/pmd/pull/7198">#7198</a> [java] Fix #6731: UnnecessaryFullyQualifiedName false positive for lombok Builder<br><a href="https://github.com/pmd/pmd/pull/7469">#7469</a> [cli] Fix #7468: Serialize non-interactive progress-bar updates</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/HKUDS/DeepTutor">HKUDS/DeepTutor</a></td>
+      <td><a href="https://github.com/HKUDS/DeepTutor/pull/2223">#2223</a> fix(rag): index MinerU reference lists and skip page furniture<br><a href="https://github.com/HKUDS/DeepTutor/pull/2332">#2332</a> fix(ima): route search folder-name hits away from document hydration<br><a href="https://github.com/HKUDS/DeepTutor/pull/2502">#2502</a> fix: refuse mastery visual cards whose pixels were not inspected<br><a href="https://github.com/HKUDS/DeepTutor/pull/2556">#2556</a> fix: sync and index MDX documentation in knowledge bases</td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/thedotmack/claude-mem">thedotmack/claude-mem</a></td>
+      <td><a href="https://github.com/thedotmack/claude-mem/pull/5267">#5267</a> fix(openrouter): resend once when an endpoint refuses to disable reasoning<br><a href="https://github.com/thedotmack/claude-mem/pull/5387">#5387</a> fix(context): time out hung context-reader requests<br><a href="https://github.com/thedotmack/claude-mem/pull/5401">#5401</a> fix(observer): fill missing proxy env from Claude user settings<br><a href="https://github.com/thedotmack/claude-mem/pull/5430">#5430</a> fix(sdk): preserve queued batches on Claude 429 replies</td>
+    </tr>
+  </tbody>
+</table>
 
 <details>
 <summary>显示更多</summary>
@@ -51,7 +74,7 @@ Backend engineer focused on **Java** and distributed systems — API gateways, l
 
 | Project | Pull request |
 | --- | --- |
-| [apache/shenyu](https://github.com/apache/shenyu) | [#8922](https://github.com/apache/shenyu/pull/8922) fix(rewrite): treat absent RE2J named groups as empty<br>[#9016](https://github.com/apache/shenyu/pull/9016) fix(admin): stop cyclic schema references from overflowing the swagger import |
+| [apache/shenyu](https://github.com/apache/shenyu) | [#8922](https://github.com/apache/shenyu/pull/8922) fix(rewrite): treat absent RE2J named groups as empty |
 | [apache/hertzbeat](https://github.com/apache/hertzbeat) | [#4478](https://github.com/apache/hertzbeat/pull/4478) [bugfix] resolve firing alerts when a monitor is deleted<br>[#4696](https://github.com/apache/hertzbeat/pull/4696) [alerter]bugfix: reject cached expressions that leave trailing tokens |
 | [pmd/pmd](https://github.com/pmd/pmd) | [#7426](https://github.com/pmd/pmd/pull/7426) [java] Fix #7425: UnusedAssignment false negative when all switch branches reassign |
 | [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) | [#15391](https://github.com/Kilo-Org/kilocode/pull/15391) fix(session): reset usage stats when forking a session<br>[#15489](https://github.com/Kilo-Org/kilocode/pull/15489) fix(agent-manager): preserve untracked symlinks when moving to worktree<br>[#15973](https://github.com/Kilo-Org/kilocode/pull/15973) fix(skill): resolve duplicate skill names deterministically |
