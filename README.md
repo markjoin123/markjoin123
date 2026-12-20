@@ -63,6 +63,7 @@ Backend engineer focused on **Java** and distributed systems — API gateways, l
 | Project | Pull request |
 | --- | --- |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | [#1347](https://github.com/DietrichGebert/ponytail/pull/1347) fix(band): count only the turns since /clear in the task cost<br>[#1349](https://github.com/DietrichGebert/ponytail/pull/1349) fix(band): write board.html when importing past sessions |
+| [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | [#1805](https://github.com/TauricResearch/TradingAgents/pull/1805) fix(engine): always offer update_plan for plan-mode guidance |
 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | [#48249](https://github.com/pingdotgg/t3code/pull/48249) fix(web): keep usage-limit banner actions and one info icon in a narrow pane |
 
 </details>
