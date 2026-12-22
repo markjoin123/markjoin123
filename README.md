@@ -67,6 +67,7 @@ Backend engineer focused on **Java** and distributed systems — API gateways, l
 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | [#48547](https://github.com/pingdotgg/t3code/pull/48547) fix(server): queue mid-turn skill mentions instead of steering them<br>[#48546](https://github.com/pingdotgg/t3code/pull/48546) fix(server): Antigravity no longer probes usage limits when access is denied |
 | [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) | [#8516](https://github.com/l0ng-ai/openidea/pull/8516) fix(language): classify PHP public as Public in Structure outline<br>[#8665](https://github.com/l0ng-ai/openidea/pull/8665) fix(keymap): add Rider's extra ReSharper shortcuts |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | [#1597](https://github.com/DietrichGebert/ponytail/pull/1597) fix(band): count a forked session's copied replies once |
+| [apache/hertzbeat](https://github.com/apache/hertzbeat) | [#4696](https://github.com/apache/hertzbeat/pull/4696) [alerter]bugfix: reject cached expressions that leave trailing tokens |
 
 </details>
 
@@ -75,7 +76,7 @@ Backend engineer focused on **Java** and distributed systems — API gateways, l
 | Project | Pull request |
 | --- | --- |
 | [apache/shenyu](https://github.com/apache/shenyu) | [#8922](https://github.com/apache/shenyu/pull/8922) fix(rewrite): treat absent RE2J named groups as empty |
-| [apache/hertzbeat](https://github.com/apache/hertzbeat) | [#4478](https://github.com/apache/hertzbeat/pull/4478) [bugfix] resolve firing alerts when a monitor is deleted<br>[#4696](https://github.com/apache/hertzbeat/pull/4696) [alerter]bugfix: reject cached expressions that leave trailing tokens |
+| [apache/hertzbeat](https://github.com/apache/hertzbeat) | [#4478](https://github.com/apache/hertzbeat/pull/4478) [bugfix] resolve firing alerts when a monitor is deleted |
 | [pmd/pmd](https://github.com/pmd/pmd) | [#7426](https://github.com/pmd/pmd/pull/7426) [java] Fix #7425: UnusedAssignment false negative when all switch branches reassign |
 | [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) | [#15391](https://github.com/Kilo-Org/kilocode/pull/15391) fix(session): reset usage stats when forking a session<br>[#15489](https://github.com/Kilo-Org/kilocode/pull/15489) fix(agent-manager): preserve untracked symlinks when moving to worktree<br>[#15973](https://github.com/Kilo-Org/kilocode/pull/15973) fix(skill): resolve duplicate skill names deterministically |
 | [lobehub/lobehub](https://github.com/lobehub/lobehub) | [#21666](https://github.com/lobehub/lobehub/pull/21666) fix(onboarding): return an empty template catalog on Market 401/403<br>[#24557](https://github.com/lobehub/lobehub/pull/24557) fix(conversation-flow): keep tooled final answers outside the fold<br>[#25094](https://github.com/lobehub/lobehub/pull/25094) fix(model-runtime): keep Magpie user-named routing groups tool-capable |
