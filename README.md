@@ -37,7 +37,7 @@ Backend engineer focused on **Java** and distributed systems — API gateways, l
   <tbody>
     <tr>
       <td><a href="https://github.com/apache/shenyu">apache/shenyu</a></td>
-      <td><a href="https://github.com/apache/shenyu/pull/7861">#7861</a> fix(register): report the bound server port for gateway instance identity<br><a href="https://github.com/apache/shenyu/pull/8185">#8185</a> fix(admin): add PostgreSQL and Oracle reservation SQL for AppAuth requests<br><a href="https://github.com/apache/shenyu/pull/7987">#7987</a> fix(loadbalancer): track inflight for shortestResponse<br><a href="https://github.com/apache/shenyu/pull/8480">#8480</a> fix(admin): retry swagger pull at the backend root on 404<br><a href="https://github.com/apache/shenyu/pull/8512">#8512</a> test(admin): prefer prefixed swagger when both api-docs URLs return 200<details><summary>显示更多</summary><a href="https://github.com/apache/shenyu/pull/9016">#9016</a> fix(admin): stop cyclic schema references from overflowing the swagger import</details></td>
+      <td><a href="https://github.com/apache/shenyu/pull/7861">#7861</a> fix(register): report the bound server port for gateway instance identity<br><a href="https://github.com/apache/shenyu/pull/8185">#8185</a> fix(admin): add PostgreSQL and Oracle reservation SQL for AppAuth requests<br><a href="https://github.com/apache/shenyu/pull/7987">#7987</a> fix(loadbalancer): track inflight for shortestResponse<br><a href="https://github.com/apache/shenyu/pull/8480">#8480</a> fix(admin): retry swagger pull at the backend root on 404<br><a href="https://github.com/apache/shenyu/pull/8512">#8512</a> test(admin): prefer prefixed swagger when both api-docs URLs return 200<details><summary>显示更多</summary><a href="https://github.com/apache/shenyu/pull/9016">#9016</a> fix(admin): stop cyclic schema references from overflowing the swagger import<br><a href="https://github.com/apache/shenyu/pull/9377">#9377</a> [ISSUE #9359] Inherit global AI request transformer configuration in rule handles</details></td>
     </tr>
     <tr>
       <td><a href="https://github.com/checkstyle/checkstyle">checkstyle/checkstyle</a></td>
@@ -45,7 +45,7 @@ Backend engineer focused on **Java** and distributed systems — API gateways, l
     </tr>
     <tr>
       <td><a href="https://github.com/pmd/pmd">pmd/pmd</a></td>
-      <td><a href="https://github.com/pmd/pmd/pull/7203">#7203</a> [java] Fix #4576: UseShortArrayInitializer false positive with arrays of parameterized types<br><a href="https://github.com/pmd/pmd/pull/7202">#7202</a> [java] Fix #4531: MissingStaticMethodInNonInstantiatableClass false positive with multiple top-level classes<br><a href="https://github.com/pmd/pmd/pull/7198">#7198</a> [java] Fix #6731: UnnecessaryFullyQualifiedName false positive for lombok Builder<br><a href="https://github.com/pmd/pmd/pull/7469">#7469</a> [cli] Fix #7468: Serialize non-interactive progress-bar updates</td>
+      <td><a href="https://github.com/pmd/pmd/pull/7203">#7203</a> [java] Fix #4576: UseShortArrayInitializer false positive with arrays of parameterized types<br><a href="https://github.com/pmd/pmd/pull/7202">#7202</a> [java] Fix #4531: MissingStaticMethodInNonInstantiatableClass false positive with multiple top-level classes<br><a href="https://github.com/pmd/pmd/pull/7198">#7198</a> [java] Fix #6731: UnnecessaryFullyQualifiedName false positive for lombok Builder<br><a href="https://github.com/pmd/pmd/pull/7469">#7469</a> [cli] Fix #7468: Serialize non-interactive progress-bar updates<br><a href="https://github.com/pmd/pmd/pull/7426">#7426</a> [java] Fix #7425: UnusedAssignment false negative when all switch branches reassign</td>
     </tr>
     <tr>
       <td><a href="https://github.com/HKUDS/DeepTutor">HKUDS/DeepTutor</a></td>
@@ -77,18 +77,17 @@ Backend engineer focused on **Java** and distributed systems — API gateways, l
 | --- | --- |
 | [apache/shenyu](https://github.com/apache/shenyu) | [#8922](https://github.com/apache/shenyu/pull/8922) fix(rewrite): treat absent RE2J named groups as empty |
 | [apache/hertzbeat](https://github.com/apache/hertzbeat) | [#4478](https://github.com/apache/hertzbeat/pull/4478) [bugfix] resolve firing alerts when a monitor is deleted |
-| [pmd/pmd](https://github.com/pmd/pmd) | [#7426](https://github.com/pmd/pmd/pull/7426) [java] Fix #7425: UnusedAssignment false negative when all switch branches reassign |
 | [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) | [#15391](https://github.com/Kilo-Org/kilocode/pull/15391) fix(session): reset usage stats when forking a session<br>[#15489](https://github.com/Kilo-Org/kilocode/pull/15489) fix(agent-manager): preserve untracked symlinks when moving to worktree<br>[#15973](https://github.com/Kilo-Org/kilocode/pull/15973) fix(skill): resolve duplicate skill names deterministically |
 | [lobehub/lobehub](https://github.com/lobehub/lobehub) | [#21666](https://github.com/lobehub/lobehub/pull/21666) fix(onboarding): return an empty template catalog on Market 401/403<br>[#24557](https://github.com/lobehub/lobehub/pull/24557) fix(conversation-flow): keep tooled final answers outside the fold<br>[#25094](https://github.com/lobehub/lobehub/pull/25094) fix(model-runtime): keep Magpie user-named routing groups tool-capable |
+| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | [#1347](https://github.com/DietrichGebert/ponytail/pull/1347) fix(band): count only the turns since /clear in the task cost<br>[#1349](https://github.com/DietrichGebert/ponytail/pull/1349) fix(band): write board.html when importing past sessions |
 
 <details>
 <summary>显示更多</summary>
 
 | Project | Pull request |
 | --- | --- |
-| [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | [#1347](https://github.com/DietrichGebert/ponytail/pull/1347) fix(band): count only the turns since /clear in the task cost<br>[#1349](https://github.com/DietrichGebert/ponytail/pull/1349) fix(band): write board.html when importing past sessions |
 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | [#1805](https://github.com/TauricResearch/TradingAgents/pull/1805) fix(engine): always offer update_plan for plan-mode guidance |
-| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | [#48249](https://github.com/pingdotgg/t3code/pull/48249) fix(web): keep usage-limit banner actions and one info icon in a narrow pane<br>[#61605](https://github.com/pingdotgg/t3code/pull/61605) fix(client-runtime): searches that find nothing no longer show as failed commands |
+| [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | [#61605](https://github.com/pingdotgg/t3code/pull/61605) fix(client-runtime): searches that find nothing no longer show as failed commands |
 
 </details>
 
