@@ -88,7 +88,7 @@ Backend engineer focused on **Java** and distributed systems — API gateways, l
 | --- | --- |
 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | [#1805](https://github.com/TauricResearch/TradingAgents/pull/1805) fix(engine): always offer update_plan for plan-mode guidance |
 | [pingdotgg/t3code](https://github.com/pingdotgg/t3code) | [#61605](https://github.com/pingdotgg/t3code/pull/61605) fix(client-runtime): searches that find nothing no longer show as failed commands |
-| [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) | [#11721](https://github.com/GreptimeTeam/greptimedb/pull/11721) fix(common-time): accept two-digit timezone offsets in Timestamp::from_str |
+| [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) | [#11721](https://github.com/GreptimeTeam/greptimedb/pull/11721) fix(common-time): accept two-digit timezone offsets in Timestamp::from_str<br>[#11896](https://github.com/GreptimeTeam/greptimedb/pull/11896) fix(servers-api): set x-greptime-err-retry-hint header in Error::into_response |
 
 </details>
 
