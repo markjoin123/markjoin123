@@ -1,6 +1,6 @@
 ## Hi, I'm markxu 👋
 
-Backend engineer focused on **Java** and distributed systems — API gateways, observability, static analysis, and developer infrastructure. Active open-source contributor with **30 merged PRs** across Apache infrastructure, static analyzers, time-series databases, and AI developer tooling.
+Backend engineer focused on **Java** and distributed systems — API gateways, observability, static analysis, and developer infrastructure. Active open-source contributor with **31 merged PRs** across Apache infrastructure, static analyzers, time-series databases, and AI developer tooling.
 
 - 🔭 Active in **Apache ShenYu**, **PMD**, **Apache HertzBeat**, **Checkstyle**, **GreptimeDB**, and AI coding tools
 - 🧠 Focus areas: high-performance gateways, distributed systems, static analysis, and AI agent engineering
@@ -25,7 +25,7 @@ Backend engineer focused on **Java** and distributed systems — API gateways, o
 
 ### 🌱 Open-source contributions
 
-> **30 merged** across 10 projects · **14 in review** across 8 projects
+> **31 merged** across 11 projects · **13 in review** across 8 projects
 
 | Project | Merged | In review |
 | --- | --- | --- |
@@ -45,7 +45,7 @@ Backend engineer focused on **Java** and distributed systems — API gateways, o
 | [apache/hertzbeat](https://github.com/apache/hertzbeat) | **1** · [#4696](https://github.com/apache/hertzbeat/pull/4696) | [#4478](https://github.com/apache/hertzbeat/pull/4478) |
 | [checkstyle/checkstyle](https://github.com/checkstyle/checkstyle) | **1** · [#22063](https://github.com/checkstyle/checkstyle/pull/22063) | — |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | **1** · [#1597](https://github.com/DietrichGebert/ponytail/pull/1597) | [#1347](https://github.com/DietrichGebert/ponytail/pull/1347), [#1349](https://github.com/DietrichGebert/ponytail/pull/1349) |
-| [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) | — | [#11721](https://github.com/GreptimeTeam/greptimedb/pull/11721), [#11896](https://github.com/GreptimeTeam/greptimedb/pull/11896) |
+| [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) | **1** · [#11896](https://github.com/GreptimeTeam/greptimedb/pull/11896) | [#11721](https://github.com/GreptimeTeam/greptimedb/pull/11721) |
 | [Kilo-Org/kilocode](https://github.com/Kilo-Org/kilocode) | — | [#15391](https://github.com/Kilo-Org/kilocode/pull/15391), [#15489](https://github.com/Kilo-Org/kilocode/pull/15489), [#15973](https://github.com/Kilo-Org/kilocode/pull/15973) |
 | [lobehub/lobehub](https://github.com/lobehub/lobehub) | — | [#21666](https://github.com/lobehub/lobehub/pull/21666), [#24557](https://github.com/lobehub/lobehub/pull/24557), [#25094](https://github.com/lobehub/lobehub/pull/25094) |
 | [TauricResearch/TradingAgents](https://github.com/TauricResearch/TradingAgents) | — | [#1805](https://github.com/TauricResearch/TradingAgents/pull/1805) |
