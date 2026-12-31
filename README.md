@@ -25,7 +25,7 @@ Backend engineer focused on **Java** and distributed systems — API gateways, o
 
 ### 🌱 Open-source contributions
 
-> **31 merged** across 11 projects · **13 in review** across 8 projects
+> **31 merged** across 11 projects · **14 in review** across 9 projects
 
 | Project | Merged | In review |
 | --- | --- | --- |
@@ -41,7 +41,7 @@ Backend engineer focused on **Java** and distributed systems — API gateways, o
 
 | Project | Merged | In review |
 | --- | --- | --- |
-| [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) | **2** · [#8516](https://github.com/l0ng-ai/openidea/pull/8516), [#8665](https://github.com/l0ng-ai/openidea/pull/8665) | — |
+| [l0ng-ai/openidea](https://github.com/l0ng-ai/openidea) | **2** · [#8516](https://github.com/l0ng-ai/openidea/pull/8516), [#8665](https://github.com/l0ng-ai/openidea/pull/8665) | [#15698](https://github.com/l0ng-ai/openidea/pull/15698) |
 | [apache/hertzbeat](https://github.com/apache/hertzbeat) | **1** · [#4696](https://github.com/apache/hertzbeat/pull/4696) | [#4478](https://github.com/apache/hertzbeat/pull/4478) |
 | [checkstyle/checkstyle](https://github.com/checkstyle/checkstyle) | **1** · [#22063](https://github.com/checkstyle/checkstyle/pull/22063) | — |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | **1** · [#1597](https://github.com/DietrichGebert/ponytail/pull/1597) | [#1347](https://github.com/DietrichGebert/ponytail/pull/1347), [#1349](https://github.com/DietrichGebert/ponytail/pull/1349) |
